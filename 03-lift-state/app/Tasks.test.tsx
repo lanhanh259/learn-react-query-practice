@@ -54,7 +54,7 @@ test("hai component dùng chung một lần gọi API", async () => {
 
 test("báo lỗi một lần khi API lỗi", async () => {
   // API trả 500
-  vi.stubGlobal("fetch", vi.fn(async () => new Response(null, { status: 500 })));
+  vi.stubGlobal("fetch", vi.fn(async () => Response.json({ error: "Lỗi server" }, { status: 500 })));
   render(<Tasks />);
   const messages = await screen.findAllByText("Không tải được danh sách");
   expect(messages).toHaveLength(1);

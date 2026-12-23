@@ -29,7 +29,7 @@ function renderWithClient(ui: React.ReactNode) {
 
 // Thay fetch bằng hàm giả: API trả 200 kèm hai việc
 function mockTwoTasks() {
-  const fetchMock = vi.fn(async () =>
+  const fetchMock = vi.fn(async (..._args: unknown[]) =>
     Response.json([
       { id: 1, title: "Việc A" },
       { id: 2, title: "Việc B" },
@@ -45,7 +45,7 @@ test("TaskList: hiện Đang tải, rồi hiện danh sách", async () => {
   screen.getByText("Đang tải...");
   await screen.findByText("Việc A");
   screen.getByText("Việc B");
-  expect(fetchMock).toHaveBeenCalledWith("/api/tasks");
+  expect(fetchMock.mock.calls[0]?.[0]).toBe("/api/tasks");
 });
 
 test("TaskCount: hiện số việc", async () => {
