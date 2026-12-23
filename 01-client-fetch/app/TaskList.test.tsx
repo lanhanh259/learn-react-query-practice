@@ -34,7 +34,9 @@ test("hiện danh sách khi API trả về", async () => {
   await screen.findByText("Việc A");
   screen.getByText("Việc B");
   expect(fetchMock.mock.calls[0]?.[0]).toBe("/api/tasks");
-  // Có mảng [] thì effect chỉ gọi API một lần
+  // Có mảng [] thì effect chỉ gọi API một lần.
+  // Chờ một chút: thiếu [] thì lần gọi thứ hai tới sau khi danh sách hiện
+  await new Promise((resolve) => setTimeout(resolve, 50));
   expect(fetchMock).toHaveBeenCalledTimes(1);
 });
 
