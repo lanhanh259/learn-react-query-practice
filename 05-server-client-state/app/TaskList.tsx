@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import type { Task } from "./types";
+import { getOpenTasks } from "./getOpenTasks";
 
-// Lời giải bài 4: ô tick và dòng chữ.
-// Việc đã xong có thêm dấu ✓.
+// Lời giải bài 4: ô tick, chữ, dấu ✓.
 export default function TaskList({
   tasks,
 }: {
