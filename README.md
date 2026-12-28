@@ -7,12 +7,12 @@ Code thực hành của khoá React Query trên trang học. Mỗi bài một th
 | `react-query-start/` | React Query là gì (bài quan sát, không có bộ chấm) |
 | `first-usequery/` | useQuery đầu tiên |
 | `rq-shared-cache/` | Hai component, một lần gọi |
+| `query-provider/` | Cài React Query vào Next.js |
 | `01-client-fetch/` | Lấy dữ liệu ở Client Component |
 | `02-fetch-problems/` | Đếm request (bài quan sát, không có bộ chấm) |
 | `03-lift-state/` | Gọi API ở component cha |
 | `04-checkbox/` | Ô tick có kiểm soát |
 | `05-server-client-state/` | Server state và client state |
-| `06-query-provider/` | Cài React Query vào Next.js |
 | `08-query-states/` | Ba trạng thái |
 
 ## Lấy code
@@ -95,12 +95,12 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy `06-query-provider`
+## Chạy `query-provider`
 
 Cần Node.js 24.15 trở lên.
 
 ```bash
-cd 06-query-provider
+cd query-provider
 npm install
 npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
