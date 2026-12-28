@@ -4,14 +4,16 @@ Code thực hành của khoá React Query trên trang học. Mỗi bài một th
 
 | Thư mục | Bài |
 |---|---|
-| `01-client-fetch/` | 1. Lấy dữ liệu ở Client Component |
-| `02-fetch-problems/` | 2. Đếm request (bài quan sát, không có bộ chấm) |
-| `03-lift-state/` | 3. Gọi API ở component cha |
-| `04-checkbox/` | 4. Ô tick có kiểm soát |
-| `05-server-client-state/` | 5. Server state và client state |
-| `06-query-provider/` | 6. Cài React Query vào Next.js |
-| `07-first-usequery/` | 7. useQuery đầu tiên |
-| `08-query-states/` | 8. Ba trạng thái |
+| `react-query-start/` | React Query là gì (bài quan sát, không có bộ chấm) |
+| `first-usequery/` | useQuery đầu tiên |
+| `rq-shared-cache/` | Hai component, một lần gọi |
+| `01-client-fetch/` | Lấy dữ liệu ở Client Component |
+| `02-fetch-problems/` | Đếm request (bài quan sát, không có bộ chấm) |
+| `03-lift-state/` | Gọi API ở component cha |
+| `04-checkbox/` | Ô tick có kiểm soát |
+| `05-server-client-state/` | Server state và client state |
+| `06-query-provider/` | Cài React Query vào Next.js |
+| `08-query-states/` | Ba trạng thái |
 
 ## Lấy code
 
@@ -25,7 +27,19 @@ Khi có bài mới, gõ trong thư mục `learn-react-query-practice`:
 git pull
 ```
 
-## Chạy bài 1
+## Chạy ba bài đầu
+
+Cần Node.js 24.15 trở lên. Đổi tên thư mục theo bài bạn đang học.
+
+```bash
+cd react-query-start
+npm install
+npm run dev       # mở http://localhost:3001
+```
+
+Bài có bộ chấm (`first-usequery`, `rq-shared-cache`) thì chấm bằng `npm test`.
+
+## Chạy `01-client-fetch`
 
 Cần Node.js 24.15 trở lên.
 
@@ -36,7 +50,7 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy bài 2
+## Chạy `02-fetch-problems`
 
 Cần Node.js 24.15 trở lên.
 
@@ -46,9 +60,9 @@ npm install
 npm run dev       # mở http://localhost:3001
 ```
 
-Bài 2 là bài quan sát: không có bộ chấm, chỉ chạy app rồi đếm request trong tab Network.
+Đây là bài quan sát: không có bộ chấm, chỉ chạy app rồi đếm request trong tab Network.
 
-## Chạy bài 3
+## Chạy `03-lift-state`
 
 Cần Node.js 24.15 trở lên.
 
@@ -59,7 +73,7 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy bài 4
+## Chạy `04-checkbox`
 
 Cần Node.js 24.15 trở lên.
 
@@ -70,7 +84,7 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy bài 5
+## Chạy `05-server-client-state`
 
 Cần Node.js 24.15 trở lên.
 
@@ -81,7 +95,7 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy bài 6
+## Chạy `06-query-provider`
 
 Cần Node.js 24.15 trở lên.
 
@@ -92,18 +106,7 @@ npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
 ```
 
-## Chạy bài 7
-
-Cần Node.js 24.15 trở lên.
-
-```bash
-cd 07-first-usequery
-npm install
-npm test          # chấm bài
-npm run dev       # mở http://localhost:3001
-```
-
-## Chạy bài 8
+## Chạy `08-query-states`
 
 Cần Node.js 24.15 trở lên.
 
