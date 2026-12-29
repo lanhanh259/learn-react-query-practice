@@ -8,6 +8,7 @@ Code thực hành của khoá React Query trên trang học. Mỗi bài một th
 | `first-usequery/` | useQuery đầu tiên |
 | `rq-shared-cache/` | Hai component, một lần gọi |
 | `query-provider/` | Cài React Query vào Next.js |
+| `rq-devtools/` | Nhìn vào cache bằng Devtools |
 | `01-client-fetch/` | Lấy dữ liệu ở Client Component |
 | `02-fetch-problems/` | Đếm request (bài quan sát, không có bộ chấm) |
 | `03-lift-state/` | Gọi API ở component cha |
@@ -101,6 +102,17 @@ Cần Node.js 24.15 trở lên.
 
 ```bash
 cd query-provider
+npm install
+npm test          # chấm bài
+npm run dev       # mở http://localhost:3001
+```
+
+## Chạy `rq-devtools`
+
+Cần Node.js 24.15 trở lên.
+
+```bash
+cd rq-devtools
 npm install
 npm test          # chấm bài
 npm run dev       # mở http://localhost:3001
