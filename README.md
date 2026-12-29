@@ -10,6 +10,7 @@ Code thực hành của khoá React Query trên trang học. Mỗi bài một th
 | `query-provider/` | Cài React Query vào Next.js |
 | `rq-devtools/` | Nhìn vào cache bằng Devtools |
 | `query-states/` | Đang tải, lỗi, có dữ liệu |
+| `rq-query-error/` | Báo lỗi cho React Query |
 | `server-client-state/` | Server state và client state |
 | `client-fetch/` | Đọc code cũ: gọi API bằng useEffect (đọc thêm) |
 | `fetch-problems/` | Đổi useEffect sang useQuery (đọc thêm) |

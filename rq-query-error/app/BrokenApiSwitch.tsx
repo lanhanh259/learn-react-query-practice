@@ -1,0 +1,55 @@
+"use client";
+
+import { useSyncExternalStore }
+  from "react";
+
+// Đồ dựng cho bài học: công tắc
+// giả làm API hỏng. Chưa cần đọc.
+// Tick thì ghi cookie api-hong=1,
+// API đọc cookie này ở mỗi request.
+const listeners =
+  new Set<() => void>();
+
+function subscribe(
+  listener: () => void,
+) {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}
+
+function isBroken() {
+  return document.cookie
+    .includes("api-hong=1");
+}
+
+function setBroken(on: boolean) {
+  document.cookie = on
+    ? "api-hong=1; path=/"
+    : "api-hong=; path=/; max-age=0";
+  listeners.forEach((l) => l());
+}
+
+export default
+function BrokenApiSwitch() {
+  const broken =
+    useSyncExternalStore(
+      subscribe,
+      isBroken,
+      () => false,
+    );
+
+  return (
+    <label>
+      <input
+        type="checkbox"
+        checked={broken}
+        onChange={(e) =>
+          setBroken(e.target.checked)
+        }
+      />
+      {" "}API hỏng
+    </label>
+  );
+}
