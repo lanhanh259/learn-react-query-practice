@@ -13,6 +13,7 @@ Code thực hành của khoá React Query trên trang học. Mỗi bài một th
 | `rq-query-error/` | Báo lỗi cho React Query |
 | `server-client-state/` | Server state và client state |
 | `rq-refetch/` | Nút Tải lại |
+| `rq-refetch-triggers/` | Khi nào tự tải lại (bài quan sát, không có bộ chấm) |
 | `client-fetch/` | Đọc code cũ: gọi API bằng useEffect (đọc thêm) |
 | `fetch-problems/` | Đổi useEffect sang useQuery (đọc thêm) |
 
