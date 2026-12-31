@@ -42,7 +42,7 @@ npm run dev       # mở http://localhost:3001
 
 ## Tên thư mục đã đổi
 
-Thư mục trước đây có số ở đầu. Nếu bạn đang làm dở trong một thư mục cũ, tìm tên mới ở bảng dưới.
+Thư mục trước đây có số ở đầu, nay đã xoá. Nếu bạn từng làm trong một thư mục cũ, tìm tên mới ở bảng dưới.
 
 | Tên cũ | Tên mới |
 |---|---|
